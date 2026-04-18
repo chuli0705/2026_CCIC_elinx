@@ -1,0 +1,12 @@
+Analysis & Synthesis Status : Successful - Fri Apr 17 14:09:10 2026
+eLinx 64-Bit Version : 13.0.1 Build 232 06/12/2013 SP 1 SJ Full Version
+Revision Name : CCIC_2026_test
+Top-level Entity Name : top
+Family : eHiChip6
+Total logic elements : 1,990
+Total pins : 88
+Total virtual pins : 0
+Total memory bits : 131,072
+DSP block 9-bit elements : 0
+Total PLLs : 2
+Total DLLs : 0

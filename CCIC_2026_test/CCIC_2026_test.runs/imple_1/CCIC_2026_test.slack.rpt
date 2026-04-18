@@ -1,0 +1,12 @@
+Type	Slack(ns)	Actual Fmax(MHz)
+clock name:\hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_clk0 Fmax:121.669 sync_slack:1.781 async_slack:N/A
+clock name:\hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_clk1 Fmax:166.973 sync_slack:34.011 async_slack:N/A
+clock name:\hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_clk1 clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk0 sync_slack:4.946 async_slack:N/A
+clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk0 clock name:\hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_clk1 sync_slack:N/A async_slack:-4.641
+clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk0 Fmax:118.092 sync_slack:-0.468 async_slack:-1.904
+clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk0 clock name:ov5640_pclk sync_slack:N/A async_slack:-3.155
+clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk2 Fmax:139.315 sync_slack:12.822 async_slack:N/A
+clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk2 clock name:ov5640_pclk sync_slack:N/A async_slack:8.943
+clock name:ov5640_pclk clock name:\pll_inst:pll_inst|altpll:altpll_component|_clk0 sync_slack:6.890 async_slack:N/A
+clock name:ov5640_pclk Fmax:195.656 sync_slack:994.889 async_slack:N/A
+all_path_min_slack:-4.641  all_route_min_slack:-4.641

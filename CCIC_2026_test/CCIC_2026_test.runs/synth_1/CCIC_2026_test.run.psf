@@ -1,0 +1,7 @@
+source $vecdir/CCIC_2026_test.srcs/sources_1/ip/fifo_ov5640/fifo_ov5640.edc
+read_sdc $vecdir/CCIC_2026_test.srcs/sources_1/ip/fifo_ov5640/fifo_ov5640.edc
+source $vecdir/CCIC_2026_test.srcs/sources_1/ip/fifo_hdmi/fifo_hdmi.edc
+read_sdc $vecdir/CCIC_2026_test.srcs/sources_1/ip/fifo_hdmi/fifo_hdmi.edc
+source $vecdir/CCIC_2026_test.srcs/constrs_1/new/CCIC_2026_test.edc
+read_sdc $vecdir/CCIC_2026_test.srcs/constrs_1/new/CCIC_2026_test.edc
+set_global_assignment -name TARGET_CONSTRAINT_FILE $vecdir/CCIC_2026_test.srcs/constrs_1/new/CCIC_2026_test.edc

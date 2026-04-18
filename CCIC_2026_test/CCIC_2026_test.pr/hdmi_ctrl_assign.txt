@@ -1,0 +1,2 @@
+hdmi_rst_n,pll_locked
+i2c_start_n,rst_delay_cnt

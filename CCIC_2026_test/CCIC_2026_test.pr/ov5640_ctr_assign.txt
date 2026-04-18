@@ -1,0 +1,5 @@
+addr,lut
+wrdata,lut
+Go,delay_cnt
+camera_rst_n,delay_cnt,!ack
+delay5ms_flag,delay5ms_cnt,!ack

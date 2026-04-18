@@ -1,0 +1,57 @@
+2026-04-17 14:09:12,256 [INFO] Copyright (C) 2017-2024 eHiWAY Corporation
+2026-04-17 14:09:12,257 [INFO] Your use of eHiWAY Corporation's design tools, logic functions 
+2026-04-17 14:09:12,257 [INFO] and other software and tools, and its EMPP partner logic 
+2026-04-17 14:09:12,257 [INFO] functions, and any output files from any of the foregoing 
+2026-04-17 14:09:12,257 [INFO] (including device programming or simulation files), and any 
+2026-04-17 14:09:12,257 [INFO] associated documentation or information are expressly subject 
+2026-04-17 14:09:12,257 [INFO] to the terms and conditions of the eHiWAY Program License 
+2026-04-17 14:09:12,258 [INFO] Subscription Agreement, or other applicable license agreement, including, 
+2026-04-17 14:09:12,258 [INFO] without limitation, that your use is for the sole purpose of 
+2026-04-17 14:09:12,258 [INFO] programming logic devices manufactured by eHiWAY and sold by 
+2026-04-17 14:09:12,258 [INFO] eHiWAY or its authorized distributors.  Please refer to the 
+2026-04-17 14:09:12,258 [INFO] applicable agreement for further details.
+2026-04-17 14:09:12,258 [INFO] VENDOR "eHiWAY"
+
+2026-04-17 14:09:12,258 [INFO] PROGRAM "eLinx 64-Bit"
+2026-04-17 14:09:12,258 [INFO] VERSION "Version 3.0.7 Build 1/22/2025 Full Version"
+2026-04-17 14:09:12,671 [INFO] [ARC_Proc_5]:Deserialize device ends.
+2026-04-17 14:09:12,941 [INFO] [ARC_Proc_1]:Deserialize tiles ends.
+2026-04-17 14:09:12,991 [INFO] [UDM_Nlist_1]:Lauched netlist parser: Checking lpm/series_status_list/psf info...
+2026-04-17 14:09:12,991 [INFO] [UDM_Nlist_1]:Current top_level_entity name is top.
+2026-04-17 14:09:12,991 [INFO] [UDM_Nlist_1]:Current series name is eHiChip6.
+2026-04-17 14:09:12,991 [INFO] [UDM_Nlist_1]:Current device name is EQ6HL130.
+2026-04-17 14:09:13,005 [INFO] [UDM_Nlist_15]:Begin parsing netlist...
+2026-04-17 14:09:13,674 [INFO] [UDM_udm_parser_1]:ValidWire set have NOT signal \gnd , so port 3229 link gnd signal!
+2026-04-17 14:09:13,690 [INFO] [UDM_Nlist_19]:Check netlist file is normal after Parse netlist file .
+2026-04-17 14:09:13,690 [INFO] [UDM_Nlist_20]:Parse netlist file success.
+2026-04-17 14:09:13,690 [INFO] [UDM_Nlist_21]:Netlist parser time consumed 0.672 second(s).
+2026-04-17 14:09:13,692 [INFO] [UDM_IP_1]:Begin parsing IP file(s)...
+2026-04-17 14:09:13,695 [INFO] [UDM_IP_1]:Parse IP file success.
+2026-04-17 14:09:13,695 [INFO] [UDM_IP_1]:parse_ip_specific complete.
+2026-04-17 14:09:13,695 [INFO] [UDM_Mem_1]:VQM have NOT memory 
+2026-04-17 14:09:13,695 [INFO] [UDM_Mem_1]:parse_mem_initial complete.
+2026-04-17 14:09:13,708 [INFO] udm drc.....
+
+2026-04-17 14:09:13,740 [CRIT] [UCM_M_1]:ov5640_pclk Unconstrained
+
+2026-04-17 14:09:13,761 [INFO] [Packer_Proc_1]:Launched Packer...
+2026-04-17 14:09:17,542 [INFO] [Packer]:Pre-processing run-time is 0.001 seconds.
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: ov5640_pclk
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \comb~0
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_clk0
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_clk1
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|_locked
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \ov5640_init:camera_init|Init_Done
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \pll_inst:pll_inst|altpll:altpll_component|_clk0
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \pll_inst:pll_inst|altpll:altpll_component|_clk2
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \pll_inst:pll_inst|altpll:altpll_component|_locked
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|comb~0
+2026-04-17 14:09:17,577 [INFO] CanGlobal_Signal: \sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|comb~1
+2026-04-17 14:09:17,617 [INFO] [Packer_Proc_0]:DoPacking, Pack with module. 
+2026-04-17 14:09:17,622 [INFO] [Packer_Proc_0]:PARALLEL PACK begin. 
+2026-04-17 14:09:17,756 [INFO] [Packer_Proc_2]:Packer process is complete.
+2026-04-17 14:09:17,874 [INFO] [UDM_ICAP_1]:Parse Icap file success.
+2026-04-17 14:09:17,874 [INFO] [UDM_ICAP_1]:parse_icap_specific complete.
+2026-04-17 14:09:17,876 [INFO] Writing statistical info to file is completed
+2026-04-17 14:09:17,947 [INFO] [UDM_Save_0]:Save eLinx design check point(.ecp) complete.
+2026-04-17 14:09:18,538 [INFO] [UDM_Write_10]:Write cluster XML file complete.

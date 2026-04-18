@@ -1,0 +1,384 @@
+#blk_name	x	y	z	index
+stratix_clb0	49	16	0	#0
+stratix_clb1	49	15	0	#1
+stratix_clb2	46	13	0	#2
+stratix_clb3	46	12	0	#3
+stratix_clb4	53	14	0	#4
+stratix_clb5	53	13	0	#5
+stratix_clb6	52	14	0	#6
+stratix_clb7	52	13	0	#7
+stratix_clb8	142	13	0	#8
+stratix_clb9	143	15	0	#9
+stratix_clb10	143	14	0	#10
+stratix_clb11	136	15	0	#11
+stratix_clb12	136	14	0	#12
+stratix_clb13	127	12	0	#13
+stratix_clb14	127	11	0	#14
+stratix_clb15	127	10	0	#15
+stratix_clb16	126	13	0	#16
+stratix_clb17	120	12	0	#17
+stratix_clb18	120	11	0	#18
+stratix_clb19	127	19	0	#19
+stratix_clb20	129	19	0	#20
+stratix_clb21	129	18	0	#21
+stratix_clb22	32	14	0	#22
+stratix_clb23	28	17	0	#23
+stratix_clb24	28	16	0	#24
+stratix_clb25	36	20	0	#25
+stratix_clb26	36	19	0	#26
+stratix_clb27	34	17	0	#27
+stratix_clb28	34	16	0	#28
+stratix_clb29	35	18	0	#29
+stratix_clb30	35	17	0	#30
+stratix_mem31	38	24	0	#31
+stratix_mem32	38	9	0	#32
+stratix_mem33	38	7	0	#33
+stratix_mem34	38	20	0	#34
+stratix_mem35	38	8	0	#35
+stratix_mem36	38	3	0	#36
+stratix_mem37	38	5	0	#37
+stratix_mem38	38	2	0	#38
+stratix_mem39	38	23	0	#39
+stratix_mem40	38	21	0	#40
+stratix_mem41	38	4	0	#41
+stratix_mem42	38	10	0	#42
+stratix_mem43	38	14	0	#43
+stratix_mem44	38	11	0	#44
+stratix_mem45	38	12	0	#45
+stratix_mem46	38	6	0	#46
+stratix_clb47	31	15	0	#47
+stratix_clb48	31	14	0	#48
+stratix_clb49	41	14	0	#49
+stratix_clb50	41	13	0	#50
+stratix_clb51	33	14	0	#51
+stratix_clb52	33	13	0	#52
+stratix_clb53	41	12	0	#53
+stratix_clb54	41	11	0	#54
+stratix_clb55	29	13	0	#55
+stratix_mem56	50	7	0	#56
+stratix_mem57	50	15	0	#57
+stratix_mem58	38	15	0	#58
+stratix_mem59	50	12	0	#59
+stratix_mem60	38	19	0	#60
+stratix_mem61	38	13	0	#61
+stratix_mem62	38	18	0	#62
+stratix_mem63	38	16	0	#63
+stratix_mem64	38	17	0	#64
+stratix_mem65	50	23	0	#65
+stratix_mem66	50	13	0	#66
+stratix_mem67	50	14	0	#67
+stratix_mem68	50	4	0	#68
+stratix_mem69	50	9	0	#69
+stratix_mem70	50	3	0	#70
+stratix_mem71	38	22	0	#71
+stratix_clb72	40	17	0	#72
+stratix_clb73	40	16	0	#73
+stratix_clb74	42	17	0	#74
+stratix_clb75	42	16	0	#75
+stratix_clb76	46	19	0	#76
+stratix_clb77	36	15	0	#77
+stratix_clb78	40	12	0	#78
+stratix_clb79	45	13	0	#79
+stratix_clb80	44	12	0	#80
+stratix_clb81	49	14	0	#81
+stratix_clb82	46	14	0	#82
+stratix_clb83	49	12	0	#83
+stratix_clb84	45	12	0	#84
+stratix_ppll85	166	4	0	#85
+stratix_clb86	54	14	0	#86
+stratix_clb87	55	12	0	#87
+stratix_clb88	52	15	0	#88
+stratix_clb89	54	13	0	#89
+stratix_clb90	53	12	0	#90
+stratix_clb91	48	18	0	#91
+stratix_clb92	140	13	0	#92
+stratix_clb93	141	15	0	#93
+stratix_clb94	142	12	0	#94
+stratix_clb95	139	13	0	#95
+stratix_clb96	141	12	0	#96
+stratix_clb97	141	13	0	#97
+stratix_clb98	140	15	0	#98
+stratix_clb99	139	12	0	#99
+stratix_clb100	137	11	0	#100
+stratix_clb101	136	13	0	#101
+stratix_clb102	135	12	0	#102
+stratix_clb103	135	14	0	#103
+stratix_clb104	135	13	0	#104
+stratix_clb105	136	11	0	#105
+stratix_clb106	134	12	0	#106
+stratix_clb107	136	12	0	#107
+stratix_clb108	135	15	0	#108
+stratix_clb109	143	16	0	#109
+stratix_clb110	141	11	0	#110
+stratix_clb111	142	14	0	#111
+stratix_clb112	141	14	0	#112
+stratix_clb113	134	13	0	#113
+stratix_clb114	137	13	0	#114
+stratix_clb115	137	14	0	#115
+stratix_clb116	134	14	0	#116
+stratix_clb117	140	11	0	#117
+stratix_clb118	135	11	0	#118
+stratix_clb119	137	15	0	#119
+stratix_clb120	134	11	0	#120
+stratix_clb121	134	15	0	#121
+stratix_clb122	140	14	0	#122
+stratix_clb123	139	14	0	#123
+stratix_clb124	127	14	0	#124
+stratix_clb125	128	11	0	#125
+stratix_clb126	121	12	0	#126
+stratix_clb127	126	12	0	#127
+stratix_clb128	129	11	0	#128
+stratix_clb129	128	12	0	#129
+stratix_clb130	127	13	0	#130
+stratix_clb131	128	13	0	#131
+stratix_clb132	129	14	0	#132
+stratix_clb133	125	18	0	#133
+stratix_clb134	126	17	0	#134
+stratix_clb135	126	15	0	#135
+stratix_clb136	125	17	0	#136
+stratix_clb137	125	16	0	#137
+stratix_clb138	125	19	0	#138
+stratix_clb139	127	18	0	#139
+stratix_clb140	129	16	0	#140
+stratix_clb141	127	15	0	#141
+stratix_clb142	129	15	0	#142
+stratix_clb143	127	17	0	#143
+stratix_clb144	127	16	0	#144
+stratix_clb145	128	15	0	#145
+stratix_clb146	126	16	0	#146
+stratix_clb147	128	16	0	#147
+stratix_clb148	128	18	0	#148
+stratix_clb149	128	17	0	#149
+stratix_clb150	123	19	0	#150
+stratix_clb151	124	16	0	#151
+stratix_clb152	125	13	0	#152
+stratix_clb153	122	17	0	#153
+stratix_clb154	122	16	0	#154
+stratix_clb155	125	12	0	#155
+stratix_clb156	125	11	0	#156
+stratix_clb157	123	12	0	#157
+stratix_clb158	122	15	0	#158
+stratix_clb159	124	11	0	#159
+stratix_clb160	125	14	0	#160
+stratix_clb161	124	14	0	#161
+stratix_clb162	121	14	0	#162
+stratix_clb163	120	14	0	#163
+stratix_clb164	123	17	0	#164
+stratix_clb165	126	14	0	#165
+stratix_clb166	125	15	0	#166
+stratix_clb167	123	14	0	#167
+stratix_clb168	120	19	0	#168
+stratix_clb169	122	13	0	#169
+stratix_clb170	121	15	0	#170
+stratix_clb171	121	19	0	#171
+stratix_clb172	120	16	0	#172
+stratix_clb173	120	18	0	#173
+stratix_clb174	124	17	0	#174
+stratix_clb175	123	18	0	#175
+stratix_clb176	122	14	0	#176
+stratix_clb177	123	16	0	#177
+stratix_clb178	124	19	0	#178
+stratix_clb179	121	17	0	#179
+stratix_clb180	120	15	0	#180
+stratix_clb181	120	13	0	#181
+stratix_clb182	124	13	0	#182
+stratix_clb183	122	11	0	#183
+stratix_clb184	124	15	0	#184
+stratix_clb185	121	18	0	#185
+stratix_clb186	124	12	0	#186
+stratix_clb187	123	13	0	#187
+stratix_clb188	121	16	0	#188
+stratix_clb189	123	15	0	#189
+stratix_ppll190	166	5	0	#190
+stratix_clb191	33	20	0	#191
+stratix_clb192	32	19	0	#192
+stratix_clb193	32	17	0	#193
+stratix_clb194	33	19	0	#194
+stratix_clb195	31	18	0	#195
+stratix_clb196	32	18	0	#196
+stratix_clb197	29	17	0	#197
+stratix_clb198	33	18	0	#198
+stratix_clb199	21	33	0	#199
+stratix_clb200	32	20	0	#200
+stratix_clb201	29	16	0	#201
+stratix_clb202	32	16	0	#202
+stratix_clb203	31	17	0	#203
+stratix_clb204	32	15	0	#204
+stratix_clb205	29	18	0	#205
+stratix_clb206	35	20	0	#206
+stratix_clb207	28	18	0	#207
+stratix_clb208	31	20	0	#208
+stratix_clb209	33	11	0	#209
+stratix_clb210	29	12	0	#210
+stratix_clb211	29	11	0	#211
+stratix_clb212	29	15	0	#212
+stratix_clb213	37	16	0	#213
+stratix_clb214	47	11	0	#214
+stratix_clb215	33	16	0	#215
+stratix_clb216	36	17	0	#216
+stratix_clb217	34	19	0	#217
+stratix_clb218	34	18	0	#218
+stratix_clb219	36	18	0	#219
+stratix_clb220	37	17	0	#220
+stratix_clb221	35	16	0	#221
+stratix_clb222	35	19	0	#222
+stratix_clb223	41	16	0	#223
+stratix_clb224	33	15	0	#224
+stratix_clb225	35	15	0	#225
+stratix_clb226	36	16	0	#226
+stratix_clb227	48	15	0	#227
+stratix_clb228	37	12	0	#228
+stratix_clb229	37	13	0	#229
+stratix_clb230	35	12	0	#230
+stratix_clb231	36	12	0	#231
+stratix_clb232	40	14	0	#232
+stratix_clb233	40	15	0	#233
+stratix_clb234	42	13	0	#234
+stratix_clb235	42	12	0	#235
+stratix_clb236	43	12	0	#236
+stratix_clb237	31	13	0	#237
+stratix_clb238	34	15	0	#238
+stratix_clb239	34	13	0	#239
+stratix_clb240	35	13	0	#240
+stratix_clb241	36	13	0	#241
+stratix_clb242	35	14	0	#242
+stratix_clb243	35	11	0	#243
+stratix_clb244	40	11	0	#244
+stratix_clb245	34	12	0	#245
+stratix_clb246	44	14	0	#246
+stratix_clb247	37	15	0	#247
+stratix_clb248	37	14	0	#248
+stratix_clb249	29	14	0	#249
+stratix_clb250	42	11	0	#250
+stratix_clb251	34	14	0	#251
+stratix_clb252	36	11	0	#252
+stratix_clb253	32	11	0	#253
+stratix_clb254	31	12	0	#254
+stratix_clb255	31	11	0	#255
+stratix_clb256	33	12	0	#256
+stratix_clb257	34	11	0	#257
+stratix_clb258	40	18	0	#258
+stratix_clb259	47	18	0	#259
+stratix_clb260	47	16	0	#260
+stratix_clb261	46	16	0	#261
+stratix_clb262	46	17	0	#262
+stratix_clb263	45	19	0	#263
+stratix_clb264	45	14	0	#264
+stratix_clb265	45	15	0	#265
+stratix_clb266	44	16	0	#266
+stratix_clb267	45	16	0	#267
+stratix_clb268	41	20	0	#268
+stratix_clb269	41	21	0	#269
+stratix_clb270	43	17	0	#270
+stratix_clb271	44	17	0	#271
+stratix_clb272	42	15	0	#272
+stratix_clb273	43	18	0	#273
+stratix_clb274	42	19	0	#274
+stratix_clb275	44	18	0	#275
+stratix_clb276	45	18	0	#276
+stratix_clb277	40	20	0	#277
+stratix_clb278	40	19	0	#278
+stratix_clb279	42	20	0	#279
+stratix_clb280	42	18	0	#280
+stratix_clb281	45	17	0	#281
+stratix_clb282	43	16	0	#282
+stratix_clb283	41	15	0	#283
+stratix_clb284	45	20	0	#284
+stratix_clb285	44	15	0	#285
+stratix_clb286	46	15	0	#286
+stratix_clb287	44	19	0	#287
+stratix_clb288	46	18	0	#288
+stratix_clb289	47	15	0	#289
+stratix_clb290	41	17	0	#290
+stratix_clb291	41	19	0	#291
+stratix_clb292	42	14	0	#292
+stratix_clb293	121	11	0	#293
+stratix_clb294	143	11	0	#294
+sys_rst_n	input	E10		stratix_pad295	115	101	0	#295
+sys_clk	input	AB12		stratix_pad296	83	0	0	#296
+sdram_we_n	output	P1		stratix_pad297	0	33	0	#297
+sdram_ras_n	output	R1		stratix_pad298	0	32	2	#298
+sdram_dq[9]	bidir	W3		stratix_pad299	0	7	2	#299
+sdram_dq[8]	bidir	U4		stratix_pad300	0	15	4	#300
+sdram_dq[7]	bidir	P5		stratix_pad301	0	19	0	#301
+sdram_dq[6]	bidir	P7		stratix_pad302	0	21	2	#302
+sdram_dq[5]	bidir	T7		stratix_pad303	0	8	2	#303
+sdram_dq[4]	bidir	U8		stratix_pad304	0	9	4	#304
+sdram_dq[3]	bidir	R8		stratix_pad305	0	15	0	#305
+sdram_dq[2]	bidir	R7		stratix_pad306	0	9	0	#306
+sdram_dq[1]	bidir	T8		stratix_pad307	0	10	2	#307
+sdram_dq[15]	bidir	AA2		stratix_pad308	1	0	0	#308
+sdram_dq[14]	bidir	V5		stratix_pad309	0	12	0	#309
+sdram_dq[13]	bidir	AB4		stratix_pad310	0	11	2	#310
+sdram_dq[12]	bidir	Y4		stratix_pad311	0	2	2	#311
+sdram_dq[11]	bidir	Y3		stratix_pad312	0	4	0	#312
+sdram_dq[10]	bidir	W4		stratix_pad313	0	3	2	#313
+sdram_dq[0]	bidir	U6		stratix_pad314	0	13	2	#314
+sdram_cs_n	output	T1		stratix_pad315	0	31	4	#315
+sdram_clk	output	P3		stratix_pad316	0	49	4	#316
+sdram_cke	output	N4		stratix_pad317	0	49	0	#317
+sdram_cas_n	output	P2		stratix_pad318	0	34	2	#318
+sdram_bank[1]	output	U1		stratix_pad319	0	29	0	#319
+sdram_bank[0]	output	T2		stratix_pad320	0	31	0	#320
+sdram_addr[9]	output	AB2		stratix_pad321	1	0	6	#321
+sdram_addr[8]	output	Y2		stratix_pad322	0	1	0	#322
+sdram_addr[7]	output	Y1		stratix_pad323	0	1	4	#323
+sdram_addr[6]	output	V1		stratix_pad324	0	28	0	#324
+sdram_addr[5]	output	V3		stratix_pad325	0	14	2	#325
+sdram_addr[4]	output	T6		stratix_pad326	0	17	0	#326
+sdram_addr[3]	output	U3		stratix_pad327	0	30	2	#327
+sdram_addr[2]	output	T4		stratix_pad328	0	26	2	#328
+sdram_addr[1]	output	T3		stratix_pad329	0	25	0	#329
+sdram_addr[12]	output	AA4		stratix_pad330	0	12	4	#330
+sdram_addr[11]	output	AB3		stratix_pad331	0	4	4	#331
+sdram_addr[10]	output	R3		stratix_pad332	0	33	4	#332
+sdram_addr[0]	output	R4		stratix_pad333	0	18	2	#333
+ov5640_xclk	output	L17		stratix_pad334	165	35	4	#334
+ov5640_vsync	input	R16		stratix_pad335	159	0	6	#335
+ov5640_rst_n	output	AB20		stratix_pad336	165	2	4	#336
+ov5640_pwdn	output	V20		stratix_pad337	155	0	6	#337
+ov5640_pclk	input	K17		stratix_pad338	165	35	0	#338
+ov5640_i2c_sdat	bidir	P17		stratix_pad339	163	0	0	#339
+ov5640_i2c_sclk	output	R15		stratix_pad340	159	0	0	#340
+ov5640_href	input	R19		stratix_pad341	157	0	6	#341
+ov5640_Data[7]	input	P19		stratix_pad342	165	2	0	#342
+ov5640_Data[6]	input	T18		stratix_pad343	153	0	6	#343
+ov5640_Data[5]	input	AB19		stratix_pad344	165	1	2	#344
+ov5640_Data[4]	input	Y19		stratix_pad345	161	0	0	#345
+ov5640_Data[3]	input	R17		stratix_pad346	157	0	0	#346
+ov5640_Data[2]	input	P18		stratix_pad347	163	0	6	#347
+ov5640_Data[1]	input	Y20		stratix_pad348	161	0	6	#348
+ov5640_Data[0]	input	V19		stratix_pad349	155	0	0	#349
+led[1]	output	F15		stratix_pad350	165	98	4	#350
+led[0]	output	F16		stratix_pad351	165	98	0	#351
+hdmi_vs	output	B22		stratix_pad352	165	67	0	#352
+hdmi_sda	bidir	AA20		stratix_pad353	165	6	0	#353
+hdmi_scl	bidir	AB21		stratix_pad354	165	7	2	#354
+hdmi_rst_n	output	B21		stratix_pad355	165	67	4	#355
+hdmi_hs	output	R20		stratix_pad356	165	23	4	#356
+hdmi_de	output	M21		stratix_pad357	165	28	2	#357
+hdmi_data[9]	output	T22		stratix_pad358	165	22	2	#358
+hdmi_data[8]	output	R22		stratix_pad359	165	23	0	#359
+hdmi_data[7]	output	P22		stratix_pad360	165	25	4	#360
+hdmi_data[6]	output	P21		stratix_pad361	165	24	2	#361
+hdmi_data[5]	output	N22		stratix_pad362	165	26	2	#362
+hdmi_data[4]	output	M22		stratix_pad363	165	29	4	#363
+hdmi_data[3]	output	V17		stratix_pad364	143	0	4	#364
+hdmi_data[2]	output	V18		stratix_pad365	143	0	6	#365
+hdmi_data[23]	output	AA21		stratix_pad366	165	4	4	#366
+hdmi_data[22]	output	Y21		stratix_pad367	165	9	0	#367
+hdmi_data[21]	output	AA22		stratix_pad368	165	4	0	#368
+hdmi_data[20]	output	W20		stratix_pad369	165	17	2	#369
+hdmi_data[1]	output	T19		stratix_pad370	3	0	0	#370
+hdmi_data[19]	output	Y22		stratix_pad371	165	10	2	#371
+hdmi_data[18]	output	U20		stratix_pad372	165	20	4	#372
+hdmi_data[17]	output	W22		stratix_pad373	165	18	4	#373
+hdmi_data[16]	output	V21		stratix_pad374	165	18	0	#374
+hdmi_data[15]	output	V22		stratix_pad375	165	19	2	#375
+hdmi_data[14]	output	U22		stratix_pad376	165	20	0	#376
+hdmi_data[13]	output	K22		stratix_pad377	165	30	2	#377
+hdmi_data[12]	output	K21		stratix_pad378	165	29	0	#378
+hdmi_data[11]	output	T20		stratix_pad379	3	0	6	#379
+hdmi_data[10]	output	T21		stratix_pad380	165	21	2	#380
+hdmi_data[0]	output	J22		stratix_pad381	165	51	2	#381
+hdmi_clk	output	M18		stratix_pad382	165	33	0	#382

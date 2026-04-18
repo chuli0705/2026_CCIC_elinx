@@ -1,0 +1,1 @@
+start_flag,~rx_d0,rx_d1,!sys_rst,!sys_rst,!sys_rst,!sys_rst,!sys_rst,!sys_rst

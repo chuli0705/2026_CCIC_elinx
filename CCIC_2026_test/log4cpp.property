@@ -1,0 +1,15 @@
+# log4cpp.properties
+
+log4cpp.rootCategory=DEBUG,A1
+log4cpp.category.console=DEBUG, rootAppender
+
+log4cpp.appender.rootAppender=ConsoleAppender
+log4cpp.appender.rootAppender.layout=PatternLayout
+log4cpp.appender.rootAppender.layout.ConversionPattern=[%p] %m%n 
+
+log4cpp.appender.A1=RollingFileAppender
+log4cpp.appender.A1.fileName=C:/Users/guoji/OneDrive/FPGA_Competetion/2026_CCIC/Project/elink_project_CICC/elink_project_CICC/CCIC_2026_test/CCIC_2026_test.runs/imple_1/CCIC_2026_test.edb
+log4cpp.appender.A1.maxBackupIndex=1
+log4cpp.appender.A1.append=false
+log4cpp.appender.A1.layout=PatternLayout
+log4cpp.appender.A1.layout.ConversionPattern=%d [%p] %m%n 

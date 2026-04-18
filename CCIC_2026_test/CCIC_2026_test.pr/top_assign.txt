@@ -1,0 +1,3 @@
+ov5640_xclk,clk_24m
+,~locked
+,~Init_Done

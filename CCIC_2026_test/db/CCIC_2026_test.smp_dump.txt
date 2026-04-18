@@ -1,0 +1,73 @@
+
+State Machine - |top|hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0|state
+Name state.S_WR_I2C_DONE state.S_WR_I2C state.S_WR_I2C_CHECK state.S_IDLE 
+state.S_IDLE 0 0 0 0 
+state.S_WR_I2C_CHECK 0 0 1 1 
+state.S_WR_I2C 0 1 0 1 
+state.S_WR_I2C_DONE 1 0 0 1 
+
+State Machine - |top|hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0|i2c_master_top:i2c_master_top_m0|state
+Name state.S_RD_ACK state.S_RD_REG_ADDR1 state.S_WR_REG_ADDR1 state.S_WAIT state.S_WR_STOP state.S_RD_STOP state.S_RD_DATA state.S_RD_DEV_ADDR1 state.S_RD_REG_ADDR state.S_RD_DEV_ADDR0 state.S_WR_ERR_NACK state.S_WR_ACK state.S_WR_DATA state.S_WR_REG_ADDR state.S_WR_DEV_ADDR state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.S_WR_DEV_ADDR 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.S_WR_REG_ADDR 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.S_WR_DATA 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.S_WR_ACK 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.S_WR_ERR_NACK 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.S_RD_DEV_ADDR0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.S_RD_REG_ADDR 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.S_RD_DEV_ADDR1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.S_RD_DATA 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.S_RD_STOP 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.S_WR_STOP 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.S_WAIT 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_WR_REG_ADDR1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_RD_REG_ADDR1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_RD_ACK 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |top|hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0|i2c_master_top:i2c_master_top_m0|i2c_master_byte_ctrl:byte_controller|c_state
+Name c_state.ST_IDLE c_state.ST_STOP c_state.ST_ACK c_state.ST_WRITE c_state.ST_READ c_state.ST_START 
+c_state.ST_IDLE 0 0 0 0 0 0 
+c_state.ST_START 1 0 0 0 0 1 
+c_state.ST_READ 1 0 0 0 1 0 
+c_state.ST_WRITE 1 0 0 1 0 0 
+c_state.ST_ACK 1 0 1 0 0 0 
+c_state.ST_STOP 1 1 0 0 0 0 
+
+State Machine - |top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|sm_emptyfull
+Name state_middle state_full state_empty 
+state_empty 0 0 0 
+state_middle 1 0 1 
+state_full 0 1 1 
+
+State Machine - |top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|sm_emptyfull
+Name state_middle state_full state_empty 
+state_empty 0 0 0 
+state_middle 1 0 1 
+state_full 0 1 1 
+
+State Machine - |top|ov5640_init:camera_init|state
+Name state.00 state.10 state.01 
+state.00 0 0 0 
+state.01 1 0 1 
+state.10 1 1 0 
+
+State Machine - |top|ov5640_init:camera_init|i2c_control:i2c_control|state
+Name state.RD_REG_DONE state.WAIT_RD_DONE state.RD_REG state.WR_REG_DONE state.WAIT_WR_DONE state.WR_REG state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 
+state.WR_REG 0 0 0 0 0 1 1 
+state.WAIT_WR_DONE 0 0 0 0 1 0 1 
+state.WR_REG_DONE 0 0 0 1 0 0 1 
+state.RD_REG 0 0 1 0 0 0 1 
+state.WAIT_RD_DONE 0 1 0 0 0 0 1 
+state.RD_REG_DONE 1 0 0 0 0 0 1 
+
+State Machine - |top|ov5640_init:camera_init|i2c_control:i2c_control|i2c_bit_shift:i2c_bit_shift|state
+Name state.GEN_STO state.GEN_ACK state.CHECK_ACK state.RD_DATA state.WR_DATA state.GEN_STA state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 
+state.GEN_STA 0 0 0 0 0 1 1 
+state.WR_DATA 0 0 0 0 1 0 1 
+state.RD_DATA 0 0 0 1 0 0 1 
+state.CHECK_ACK 0 0 1 0 0 0 1 
+state.GEN_ACK 0 1 0 0 0 0 1 
+state.GEN_STO 1 0 0 0 0 0 1 

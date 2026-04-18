@@ -1,0 +1,6 @@
+fifo_wr_load_p,~fifo_wr_load_r3,fifo_wr_load_r2
+fifo_rd_load_p,~fifo_rd_load_r3,fifo_rd_load_r2
+sdram_wr_ack_n,sdram_wr_ack2,~sdram_wr_ack1
+sdram_rd_ack_n,sdram_rd_ack2,~sdram_rd_ack1,!I_rst_n,!I_rst_n
+wr_aclr_wide,wr_aclr_cnt
+rd_aclr_wide,rd_aclr_cnt,!I_rst_n,~rw_bank_flag,~rw_bank_flag,!I_rst_n,~rw_bank_flag,!I_rst_n,~rw_bank_flag,!I_rst_n

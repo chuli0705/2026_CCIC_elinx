@@ -1,0 +1,2 @@
+sclk_plus,div_cnt,SCL_CNT_M
+i2c_sdat,i2c_sdat_oe,i2c_sdat_o,~Rst_n,&Cmd,&Cmd,&Cmd,&Cmd,&Cmd,&Cmd,&Cmd,&Cmd,&Cmd

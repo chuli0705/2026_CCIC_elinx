@@ -1,0 +1,12 @@
+Implementation Status : Successful
+eLinx Version : 3.0 
+Top-level Entity Name : top
+Total LUTs : 1991 / 136160 (1%)
+Total FFs : 1014 / 136160 (1%)
+Total Memorys : 32 / 1200 (3%)
+Total DSPs : 0 / 48 (0%)
+Total PLLs : 2 / 8 (25%)
+Total CLBs : 261 / 13616 (2%)
+Total Pins : 88 / 339 (26%)
+Min Slack : -468
+EndPoints : 1109

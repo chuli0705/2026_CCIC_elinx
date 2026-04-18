@@ -1,0 +1,5 @@
+addr,lut
+wrdata,lut
+Go,delay_cnt
+ov5640_rst_n,delay_cnt,~Rst_n,!ack
+delay5ms_flag,delay5ms_cnt,~Rst_n,!ack,~Rst_n,~Rst_n

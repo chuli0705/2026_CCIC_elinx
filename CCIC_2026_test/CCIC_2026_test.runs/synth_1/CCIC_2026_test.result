@@ -1,0 +1,424 @@
+Info: *******************************************************************
+Info: Running eLinx 64-Bit Analysis & Synthesis
+    Info: Version 3.0 
+    Info: Copyright (C) 2006-2024 eHiWay Corporation. All rights reserved.
+    Info: Your use of eHiWay Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the eHiWay Program License 
+    Info: Subscription Agreement, eHiWay MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by eHiWay and sold by 
+    Info: eHiWay or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Fri Apr 17 14:09:02 2026
+Info: Command: ehiway_map --read_settings_files=on --write_settings_files=off CCIC_2026_test
+Info : Parallel Compilation has detected 22 hyper-threaded processors. However, the extra hyper-threaded processors will not be used by default. Parallel Compilation will use 16 of the 16 physical processors detected instead.
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/ov5640/ov5640_init_table.v
+    Info : Found entity 1: ov5640_init_table
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sdram/sdram_control.v
+    Info : Found entity 1: sdram_control
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/hdmi_ctrl.v
+    Info : Found entity 1: hdmi_ctrl
+Warning : Unrecognized synthesis attribute "enum_state" at CCIC_2026_test.srcs/sources_1/new/sil9134_hdmi/i2c_master_byte_ctrl.v(134)
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/i2c_master_byte_ctrl.v
+    Info : Found entity 1: i2c_master_byte_ctrl
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sdram/sdram_ctrl.v
+    Info : Found entity 1: sdram_ctrl
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/hdmi_driver.v
+    Info : Found entity 1: hdmi_driver
+Info : Found 2 design units, including 2 entities, in source file /program files (x86)/ehiway/elinx3.0/bin/ip/gui/temp/ccic_2026_test/fifo_ov5640/dcfifo_mixed_inst.v
+    Info : Found entity 1: dcfifo_mixed_inst
+    Info : Found entity 2: dcfifo_inst
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/ip/fifo_hdmi/fifo_hdmi.v
+    Info : Found entity 1: fifo_hdmi
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/lut_sil9134.v
+    Info : Found entity 1: lut_sil9134
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/ov5640/i2c_control.v
+    Info : Found entity 1: i2c_control
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/ov5640/i2c_bit_shift.v
+    Info : Found entity 1: i2c_bit_shift
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/ip/clk_gen/clk_gen.v
+    Info : Found entity 1: clk_gen
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/dvp_capture/dvp_capture.v
+    Info : Found entity 1: DVP_Capture
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/ip/pll_inst/pll_inst.v
+    Info : Found entity 1: pll_inst
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sdram/sdram_top.v
+    Info : Found entity 1: sdram_top
+Warning : Unrecognized synthesis attribute "enum_state" at CCIC_2026_test.srcs/sources_1/new/sil9134_hdmi/i2c_master_bit_ctrl.v(51)
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/i2c_master_bit_ctrl.v
+    Info : Found entity 1: i2c_master_bit_ctrl
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/ip/fifo_ov5640/fifo_ov5640.v
+    Info : Found entity 1: fifo_ov5640
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sdram/sdram_fifo_ctrl.v
+    Info : Found entity 1: sdram_fifo_ctrl
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/i2c_master_top.v
+    Info : Found entity 1: i2c_master_top
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/top.v
+    Info : Found entity 1: top
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/ov5640/ov5640_init.v
+    Info : Found entity 1: ov5640_init
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sdram/sdram_cmd.v
+    Info : Found entity 1: sdram_cmd
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sdram/sdram_data.v
+    Info : Found entity 1: sdram_data
+Info : Found 1 design units, including 1 entities, in source file ccic_2026_test.srcs/sources_1/new/sil9134_hdmi/i2c_config.v
+    Info : Found entity 1: i2c_config
+Info : Elaborating entity "top" for the top level hierarchy
+Info : Elaborating entity "pll_inst" for hierarchy "pll_inst:pll_inst"
+Info : Elaborating entity "altpll" for hierarchy "pll_inst:pll_inst|altpll:altpll_component"
+Warning : Variable or input pin "configupdate" is defined but never used.
+Info : Elaborated megafunction instantiation "pll_inst:pll_inst|altpll:altpll_component"
+Info : Instantiated megafunction "pll_inst:pll_inst|altpll:altpll_component" with the following parameter:
+    Info : Parameter "clk0_divide_by" = "12"
+    Info : Parameter "clk0_duty_cycle" = "50"
+    Info : Parameter "clk0_multiply_by" = "30"
+    Info : Parameter "clk0_phase_shift" = "0"
+    Info : Parameter "clk1_divide_by" = "60"
+    Info : Parameter "clk1_duty_cycle" = "50"
+    Info : Parameter "clk1_multiply_by" = "30"
+    Info : Parameter "clk1_phase_shift" = "0"
+    Info : Parameter "clk2_divide_by" = "30"
+    Info : Parameter "clk2_duty_cycle" = "50"
+    Info : Parameter "clk2_multiply_by" = "30"
+    Info : Parameter "clk2_phase_shift" = "0"
+    Info : Parameter "clk3_divide_by" = "12"
+    Info : Parameter "clk3_duty_cycle" = "50"
+    Info : Parameter "clk3_multiply_by" = "30"
+    Info : Parameter "clk3_phase_shift" = "6000"
+    Info : Parameter "clk5_divide_by" = "30"
+    Info : Parameter "clk5_duty_cycle" = "50"
+    Info : Parameter "clk5_multiply_by" = "30"
+    Info : Parameter "clk5_phase_shift" = "0"
+    Info : Parameter "inclk0_input_frequency" = "20000"
+    Info : Parameter "operation_mode" = "NO_COMPENSATION"
+    Info : Parameter "port_pllena" = "PORT_UNUSED"
+    Info : Parameter "port_pfdena" = "PORT_UNUSED"
+    Info : Parameter "port_areset" = "PORT_USED"
+    Info : Parameter "port_locked" = "PORT_USED"
+    Info : Parameter "invalid_lock_multiplier" = "5"
+    Info : Parameter "valid_lock_multiplier" = "1"
+    Info : Parameter "port_clk0" = "PORT_USED"
+    Info : Parameter "port_clk1" = "PORT_USED"
+    Info : Parameter "port_clk2" = "PORT_USED"
+    Info : Parameter "port_clk3" = "PORT_USED"
+    Info : Parameter "port_clk4" = "PORT_UNUSED"
+    Info : Parameter "port_clk5" = "PORT_USED"
+    Info : Parameter "port_extclk0" = "PORT_UNUSED"
+    Info : Parameter "intended_device_family" = "eHiChip6"
+    Info : Parameter "lpm_type" = "altpll"
+    Info : Parameter "pll_type" = "Enhanced"
+    Info : Parameter "port_activeclock" = "PORT_UNUSED"
+    Info : Parameter "port_clkbad0" = "PORT_UNUSED"
+    Info : Parameter "port_clkbad1" = "PORT_UNUSED"
+    Info : Parameter "port_clkloss" = "PORT_UNUSED"
+    Info : Parameter "port_clkswitch" = "PORT_UNUSED"
+    Info : Parameter "port_fbin" = "PORT_UNUSED"
+    Info : Parameter "port_inclk0" = "PORT_USED"
+    Info : Parameter "port_inclk1" = "PORT_UNUSED"
+    Info : Parameter "port_phasecounterselect" = "PORT_UNUSED"
+    Info : Parameter "port_phasedone" = "PORT_UNUSED"
+    Info : Parameter "port_phasestep" = "PORT_UNUSED"
+    Info : Parameter "port_phaseupdown" = "PORT_UNUSED"
+    Info : Parameter "port_scanaclr" = "PORT_UNUSED"
+    Info : Parameter "port_scanclk" = "PORT_UNUSED"
+    Info : Parameter "port_scanclkena" = "PORT_UNUSED"
+    Info : Parameter "port_scandata" = "PORT_UNUSED"
+    Info : Parameter "port_scandataout" = "PORT_UNUSED"
+    Info : Parameter "port_scandone" = "PORT_UNUSED"
+    Info : Parameter "port_scanread" = "PORT_UNUSED"
+    Info : Parameter "port_scanwrite" = "PORT_UNUSED"
+    Info : Parameter "port_clkena0" = "PORT_UNUSED"
+    Info : Parameter "port_clkena1" = "PORT_UNUSED"
+    Info : Parameter "port_clkena2" = "PORT_UNUSED"
+    Info : Parameter "port_clkena3" = "PORT_UNUSED"
+    Info : Parameter "port_clkena4" = "PORT_UNUSED"
+    Info : Parameter "port_clkena5" = "PORT_UNUSED"
+    Info : Parameter "port_extclk1" = "PORT_UNUSED"
+    Info : Parameter "port_extclk2" = "PORT_UNUSED"
+    Info : Parameter "port_extclk3" = "PORT_UNUSED"
+Info : Elaborating entity "ov5640_init" for hierarchy "ov5640_init:camera_init"
+Info : Elaborating entity "ov5640_init_table" for hierarchy "ov5640_init:camera_init|ov5640_init_table:camera_init_table"
+Info : Elaborating entity "i2c_control" for hierarchy "ov5640_init:camera_init|i2c_control:i2c_control"
+Info : Elaborating entity "i2c_bit_shift" for hierarchy "ov5640_init:camera_init|i2c_control:i2c_control|i2c_bit_shift:i2c_bit_shift"
+Info : Elaborating entity "DVP_Capture" for hierarchy "DVP_Capture:DVP_Capture"
+Info : Elaborating entity "sdram_top" for hierarchy "sdram_top:sdram_top"
+Info : Elaborating entity "sdram_fifo_ctrl" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl"
+Info : Elaborating entity "fifo_hdmi" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi"
+Info : Elaborating entity "dcfifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo"
+Info : Instantiated megafunction "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo" with the following parameter:
+    Info : Parameter "add_ram_output_register" = "ON"
+    Info : Parameter "clocks_are_synchronized" = "FALSE"
+    Info : Parameter "intended_device_family" = "eHiChip6"
+    Info : Parameter "lpm_hint" = "RAM_BLOCK_TYPE=M4K"
+    Info : Parameter "lpm_numwords" = "4096"
+    Info : Parameter "lpm_showahead" = "ON"
+    Info : Parameter "lpm_type" = "dcfifo"
+    Info : Parameter "lpm_width" = "16"
+    Info : Parameter "lpm_widthu" = "12"
+    Info : Parameter "overflow_checking" = "ON"
+    Info : Parameter "underflow_checking" = "ON"
+    Info : Parameter "use_eab" = "ON"
+Info : Found 1 design units, including 1 entities, in source file db/dcfifo_4jl1.tdf
+    Info : Found entity 1: dcfifo_4jl1
+Info : Elaborating entity "dcfifo_4jl1" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated"
+Info : Found 1 design units, including 1 entities, in source file db/a_gray2bin_17b.tdf
+    Info : Found entity 1: a_gray2bin_17b
+Info : Elaborating entity "a_gray2bin_17b" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|a_gray2bin_17b:read_side_gray_converter"
+Info : Found 1 design units, including 1 entities, in source file db/a_graycounter_v26.tdf
+    Info : Found entity 1: a_graycounter_v26
+Info : Elaborating entity "a_graycounter_v26" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|a_graycounter_v26:rdptr_g"
+Info : Found 1 design units, including 1 entities, in source file db/a_graycounter_036.tdf
+    Info : Found entity 1: a_graycounter_036
+Info : Elaborating entity "a_graycounter_036" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|a_graycounter_036:read_counter_for_write"
+Info : Found 1 design units, including 1 entities, in source file db/altsyncram_0961.tdf
+    Info : Found entity 1: altsyncram_0961
+Info : Elaborating entity "altsyncram_0961" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|altsyncram_0961:fifo_ram"
+Info : Found 1 design units, including 1 entities, in source file db/alt_synch_pipe_2e8.tdf
+    Info : Found entity 1: alt_synch_pipe_2e8
+Info : Elaborating entity "alt_synch_pipe_2e8" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|alt_synch_pipe_2e8:read_sync_registers"
+Info : Found 1 design units, including 1 entities, in source file db/dffpipe_se9.tdf
+    Info : Found entity 1: dffpipe_se9
+Info : Elaborating entity "dffpipe_se9" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|alt_synch_pipe_2e8:read_sync_registers|dffpipe_se9:dffpipe18"
+Info : Found 1 design units, including 1 entities, in source file db/alt_synch_pipe_3e8.tdf
+    Info : Found entity 1: alt_synch_pipe_3e8
+Info : Elaborating entity "alt_synch_pipe_3e8" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|alt_synch_pipe_3e8:write_sync_registers"
+Info : Found 1 design units, including 1 entities, in source file db/dffpipe_te9.tdf
+    Info : Found entity 1: dffpipe_te9
+Info : Elaborating entity "dffpipe_te9" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|alt_synch_pipe_3e8:write_sync_registers|dffpipe_te9:dffpipe22"
+Info : Found 1 design units, including 1 entities, in source file db/add_sub_n0c.tdf
+    Info : Found entity 1: add_sub_n0c
+Info : Elaborating entity "add_sub_n0c" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|add_sub_n0c:rdusedw_subtractor"
+Info : Found 1 design units, including 1 entities, in source file db/cmpr_ns5.tdf
+    Info : Found entity 1: cmpr_ns5
+Info : Elaborating entity "cmpr_ns5" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|cmpr_ns5:address_comparer"
+Info : Found 1 design units, including 1 entities, in source file db/cmpr_ui8.tdf
+    Info : Found entity 1: cmpr_ui8
+Info : Elaborating entity "cmpr_ui8" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|cmpr_ui8:wrempty_comparison"
+Info : Found 1 design units, including 1 entities, in source file db/cntr_dva.tdf
+    Info : Found entity 1: cntr_dva
+Info : Elaborating entity "cntr_dva" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|cntr_dva:rdptr_b"
+Info : Elaborating entity "scfifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Instantiated megafunction "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel" with the following parameter:
+    Info : Parameter "ADD_RAM_OUTPUT_REGISTER" = "ON"
+    Info : Parameter "LPM_NUMWORDS" = "3"
+    Info : Parameter "LPM_SHOWAHEAD" = "ON"
+    Info : Parameter "LPM_WIDTH" = "16"
+    Info : Parameter "LPM_WIDTHU" = "2"
+    Info : Parameter "OVERFLOW_CHECKING" = "ON"
+    Info : Parameter "UNDERFLOW_CHECKING" = "ON"
+    Info : Parameter "USE_EAB" = "OFF"
+Info : Elaborating entity "a_fffifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Elaborating entity "lpm_ff" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_ff:data_node[0][1]"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_ff:data_node[0][1]", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Elaborating entity "lpm_mux" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:row_data_out_mux[0]"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:row_data_out_mux[0]", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Found 1 design units, including 1 entities, in source file db/mux_rhc.tdf
+    Info : Found entity 1: mux_rhc
+Info : Elaborating entity "mux_rhc" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:row_data_out_mux[0]|mux_rhc:auto_generated"
+Info : Elaborating entity "lpm_counter" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_counter:rd_ptr"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_counter:rd_ptr", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Found 1 design units, including 1 entities, in source file db/cntr_qve.tdf
+    Info : Found entity 1: cntr_qve
+Info : Elaborating entity "cntr_qve" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_counter:rd_ptr|cntr_qve:auto_generated"
+Info : Elaborating entity "a_fefifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Elaborating entity "lpm_compare" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_empty_compare"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_empty_compare", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Found 1 design units, including 1 entities, in source file db/cmpr_04g.tdf
+    Info : Found entity 1: cmpr_04g
+Info : Elaborating entity "cmpr_04g" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_empty_compare|cmpr_04g:auto_generated"
+Info : Elaborating entity "lpm_compare" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_full_compare"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_full_compare", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel"
+Info : Elaborating entity "fifo_ov5640" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640"
+Info : Elaborating entity "dcfifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo"
+Info : Instantiated megafunction "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo" with the following parameter:
+    Info : Parameter "add_ram_output_register" = "ON"
+    Info : Parameter "clocks_are_synchronized" = "FALSE"
+    Info : Parameter "intended_device_family" = "eHiChip6"
+    Info : Parameter "lpm_hint" = "RAM_BLOCK_TYPE=M4K"
+    Info : Parameter "lpm_numwords" = "4096"
+    Info : Parameter "lpm_showahead" = "OFF"
+    Info : Parameter "lpm_type" = "dcfifo"
+    Info : Parameter "lpm_width" = "16"
+    Info : Parameter "lpm_widthu" = "12"
+    Info : Parameter "overflow_checking" = "ON"
+    Info : Parameter "underflow_checking" = "ON"
+    Info : Parameter "use_eab" = "ON"
+Info : Found 1 design units, including 1 entities, in source file db/dcfifo_lml1.tdf
+    Info : Found entity 1: dcfifo_lml1
+Info : Elaborating entity "dcfifo_lml1" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated"
+Info : Found 1 design units, including 1 entities, in source file db/a_graycounter_136.tdf
+    Info : Found entity 1: a_graycounter_136
+Info : Elaborating entity "a_graycounter_136" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|a_graycounter_136:read_counter_for_write"
+Info : Found 1 design units, including 1 entities, in source file db/alt_synch_pipe_4e8.tdf
+    Info : Found entity 1: alt_synch_pipe_4e8
+Info : Elaborating entity "alt_synch_pipe_4e8" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|alt_synch_pipe_4e8:read_sync_registers"
+Info : Found 1 design units, including 1 entities, in source file db/dffpipe_ue9.tdf
+    Info : Found entity 1: dffpipe_ue9
+Info : Elaborating entity "dffpipe_ue9" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|alt_synch_pipe_4e8:read_sync_registers|dffpipe_ue9:dffpipe14"
+Info : Found 1 design units, including 1 entities, in source file db/alt_synch_pipe_5e8.tdf
+    Info : Found entity 1: alt_synch_pipe_5e8
+Info : Elaborating entity "alt_synch_pipe_5e8" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|alt_synch_pipe_5e8:write_sync_registers"
+Info : Found 1 design units, including 1 entities, in source file db/dffpipe_ve9.tdf
+    Info : Found entity 1: dffpipe_ve9
+Info : Elaborating entity "dffpipe_ve9" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|alt_synch_pipe_5e8:write_sync_registers|dffpipe_ve9:dffpipe18"
+Info : Elaborating entity "scfifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel"
+Info : Instantiated megafunction "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel" with the following parameter:
+    Info : Parameter "ADD_RAM_OUTPUT_REGISTER" = "ON"
+    Info : Parameter "LPM_NUMWORDS" = "3"
+    Info : Parameter "LPM_SHOWAHEAD" = "OFF"
+    Info : Parameter "LPM_WIDTH" = "16"
+    Info : Parameter "LPM_WIDTHU" = "2"
+    Info : Parameter "OVERFLOW_CHECKING" = "ON"
+    Info : Parameter "UNDERFLOW_CHECKING" = "ON"
+    Info : Parameter "USE_EAB" = "OFF"
+Info : Elaborating entity "a_fffifo" for hierarchy "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo"
+Info : Elaborated megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo", which is child of megafunction instantiation "sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel"
+Info : Elaborating entity "sdram_control" for hierarchy "sdram_top:sdram_top|sdram_control:sdram_control"
+Info : Elaborating entity "sdram_cmd" for hierarchy "sdram_top:sdram_top|sdram_control:sdram_control|sdram_cmd:sdram_cmd"
+Info : Elaborating entity "sdram_ctrl" for hierarchy "sdram_top:sdram_top|sdram_control:sdram_control|sdram_ctrl:sdram_ctrl"
+Info : Elaborating entity "sdram_data" for hierarchy "sdram_top:sdram_top|sdram_control:sdram_control|sdram_data:sdram_data"
+Info : Elaborating entity "hdmi_ctrl" for hierarchy "hdmi_ctrl:hdmi_ctrl"
+Warning : Verilog HDL or VHDL warning at hdmi_ctrl.v(79): object "i2c_start_n" assigned a value but never read
+Info : Elaborating entity "hdmi_driver" for hierarchy "hdmi_ctrl:hdmi_ctrl|hdmi_driver:hdmi_driver_u"
+Warning : Verilog HDL assignment warning at hdmi_driver.v(72): truncated value with size 12 to match size of target (11)
+Warning : Verilog HDL assignment warning at hdmi_driver.v(82): truncated value with size 12 to match size of target (11)
+Info : Elaborating entity "clk_gen" for hierarchy "hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst"
+Info : Elaborating entity "altpll" for hierarchy "hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component"
+Warning : Variable or input pin "configupdate" is defined but never used.
+Info : Elaborated megafunction instantiation "hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component"
+Info : Instantiated megafunction "hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component" with the following parameter:
+    Info : Parameter "clk0_divide_by" = "14"
+    Info : Parameter "clk0_duty_cycle" = "50"
+    Info : Parameter "clk0_multiply_by" = "28"
+    Info : Parameter "clk0_phase_shift" = "0"
+    Info : Parameter "clk1_divide_by" = "56"
+    Info : Parameter "clk1_duty_cycle" = "50"
+    Info : Parameter "clk1_multiply_by" = "28"
+    Info : Parameter "clk1_phase_shift" = "0"
+    Info : Parameter "clk5_divide_by" = "28"
+    Info : Parameter "clk5_duty_cycle" = "50"
+    Info : Parameter "clk5_multiply_by" = "28"
+    Info : Parameter "clk5_phase_shift" = "0"
+    Info : Parameter "inclk0_input_frequency" = "20000"
+    Info : Parameter "operation_mode" = "NO_COMPENSATION"
+    Info : Parameter "port_pllena" = "PORT_UNUSED"
+    Info : Parameter "port_pfdena" = "PORT_UNUSED"
+    Info : Parameter "port_areset" = "PORT_USED"
+    Info : Parameter "port_locked" = "PORT_USED"
+    Info : Parameter "invalid_lock_multiplier" = "5"
+    Info : Parameter "valid_lock_multiplier" = "1"
+    Info : Parameter "port_clk0" = "PORT_USED"
+    Info : Parameter "port_clk1" = "PORT_USED"
+    Info : Parameter "port_clk2" = "PORT_UNUSED"
+    Info : Parameter "port_clk3" = "PORT_UNUSED"
+    Info : Parameter "port_clk4" = "PORT_UNUSED"
+    Info : Parameter "port_clk5" = "PORT_USED"
+    Info : Parameter "port_extclk0" = "PORT_UNUSED"
+    Info : Parameter "intended_device_family" = "eHiChip6"
+    Info : Parameter "lpm_type" = "altpll"
+    Info : Parameter "pll_type" = "Enhanced"
+    Info : Parameter "port_activeclock" = "PORT_UNUSED"
+    Info : Parameter "port_clkbad0" = "PORT_UNUSED"
+    Info : Parameter "port_clkbad1" = "PORT_UNUSED"
+    Info : Parameter "port_clkloss" = "PORT_UNUSED"
+    Info : Parameter "port_clkswitch" = "PORT_UNUSED"
+    Info : Parameter "port_fbin" = "PORT_UNUSED"
+    Info : Parameter "port_inclk0" = "PORT_USED"
+    Info : Parameter "port_inclk1" = "PORT_UNUSED"
+    Info : Parameter "port_phasecounterselect" = "PORT_UNUSED"
+    Info : Parameter "port_phasedone" = "PORT_UNUSED"
+    Info : Parameter "port_phasestep" = "PORT_UNUSED"
+    Info : Parameter "port_phaseupdown" = "PORT_UNUSED"
+    Info : Parameter "port_scanaclr" = "PORT_UNUSED"
+    Info : Parameter "port_scanclk" = "PORT_UNUSED"
+    Info : Parameter "port_scanclkena" = "PORT_UNUSED"
+    Info : Parameter "port_scandata" = "PORT_UNUSED"
+    Info : Parameter "port_scandataout" = "PORT_UNUSED"
+    Info : Parameter "port_scandone" = "PORT_UNUSED"
+    Info : Parameter "port_scanread" = "PORT_UNUSED"
+    Info : Parameter "port_scanwrite" = "PORT_UNUSED"
+    Info : Parameter "port_clkena0" = "PORT_UNUSED"
+    Info : Parameter "port_clkena1" = "PORT_UNUSED"
+    Info : Parameter "port_clkena2" = "PORT_UNUSED"
+    Info : Parameter "port_clkena3" = "PORT_UNUSED"
+    Info : Parameter "port_clkena4" = "PORT_UNUSED"
+    Info : Parameter "port_clkena5" = "PORT_UNUSED"
+    Info : Parameter "port_extclk1" = "PORT_UNUSED"
+    Info : Parameter "port_extclk2" = "PORT_UNUSED"
+    Info : Parameter "port_extclk3" = "PORT_UNUSED"
+Info : Elaborating entity "i2c_config" for hierarchy "hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0"
+Info : Elaborating entity "i2c_master_top" for hierarchy "hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0|i2c_master_top:i2c_master_top_m0"
+Info : Verilog HDL Case Statement information at i2c_master_top.v(224): all case item expressions in this case statement are onehot
+Info : Elaborating entity "i2c_master_byte_ctrl" for hierarchy "hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0|i2c_master_top:i2c_master_top_m0|i2c_master_byte_ctrl:byte_controller"
+Info : Elaborating entity "i2c_master_bit_ctrl" for hierarchy "hdmi_ctrl:hdmi_ctrl|i2c_config:i2c_config_m0|i2c_master_top:i2c_master_top_m0|i2c_master_byte_ctrl:byte_controller|i2c_master_bit_ctrl:bit_controller"
+Warning : Verilog HDL assignment warning at i2c_master_bit_ctrl.v(120): truncated value with size 16 to match size of target (14)
+Warning : Verilog HDL assignment warning at i2c_master_bit_ctrl.v(121): truncated value with size 32 to match size of target (14)
+Warning : Verilog HDL Synthesis Attribute warning at i2c_master_bit_ctrl.v(267): ignoring full_case attribute on case statement with explicit default case item
+Info : Verilog HDL Case Statement information at i2c_master_bit_ctrl.v(267): all case item expressions in this case statement are onehot
+Warning : Verilog HDL Case Statement warning at i2c_master_bit_ctrl.v(263): honored full_case synthesis attribute - differences between design synthesis and simulation may occur
+Info : Elaborating entity "lut_sil9134" for hierarchy "hdmi_ctrl:hdmi_ctrl|lut_sil9134:lut_sil9134_m0"
+Info : Limiting M512 RAM block usage to 0 M512 RAM block(s) for the Top
+Info : Limiting MRAM/M144K RAM block usage to 0 MRAM/M144K RAM block(s) for the Top
+Info : Limiting M512 RAM block usage to 0 M512 RAM block(s) for the Top
+Info : Limiting MRAM/M144K RAM block usage to 0 MRAM/M144K RAM block(s) for the Top
+Warning : 2 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Warning : Output pins are stuck at VCC or GND
+    Warning : Pin "ov5640_pwdn" is stuck at GND
+Info : Registers with preset signals will power-up high
+Info : 21 registers lost all their fanouts during netlist optimizations.
+Info : Generated suppressed messages file C:/Users/guoji/OneDrive/FPGA_Competetion/2026_CCIC/Project/elink_project_CICC/elink_project_CICC/CCIC_2026_test/CCIC_2026_test.runs/synth_1/CCIC_2026_test.map.smsg
+Info : Generating hard_block partition "hard_block:auto_generated_inst"
+    Info : Adding 3 node(s), including 0 DDIO, 2 PLL, 0 transceiver and 1 LCELL
+Warning : Output port clk1 of PLL "pll_inst:pll_inst|altpll:altpll_component|pll" feeds an output pin via global clocks -- jitter performance depends on switching rate of other design elements. Use PLL dedicated clock outputs to ensure jitter performance
+Warning : Output port clk1 of PLL "hdmi_ctrl:hdmi_ctrl|clk_gen:clk_gen_inst|altpll:altpll_component|pll" feeds an output pin via global clocks -- jitter performance depends on switching rate of other design elements. Use PLL dedicated clock outputs to ensure jitter performance
+Info : Implemented 2112 device resources after synthesis - the final resource count might be different
+    Info : Implemented 13 input pins
+    Info : Implemented 56 output pins
+    Info : Implemented 19 bidirectional pins
+    Info : Implemented 1990 logic cells
+    Info : Implemented 32 RAM segments
+    Info : Implemented 2 PLLs
+Info: eLinx 64-Bit Analysis & Synthesis was successful. 0 errors, 16 warnings
+    Info: Peak virtual memory: 4663 megabytes
+    Info: Processing ended: Fri Apr 17 14:09:10 2026
+    Info: Elapsed time: 00:00:08
+    Info: Total CPU time (on all processors): 00:00:07
+
+Info: *******************************************************************
+Info: Running eLinx 64-Bit Compiler Database Interface
+    Info: Version 3.0 
+    Info: Copyright (C) 2006-2024 eHiWay Corporation. All rights reserved.
+    Info: Your use of eHiWay Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the eHiWay Program License 
+    Info: Subscription Agreement, eHiWay MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by eHiWay and sold by 
+    Info: eHiWay or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Fri Apr 17 14:09:11 2026
+Info: Command: ehiway_cdb CCIC_2026_test -c CCIC_2026_test --vqm=C:/Users/guoji/OneDrive/FPGA_Competetion/2026_CCIC/Project/elink_project_CICC/elink_project_CICC/CCIC_2026_test/CCIC_2026_test.runs/synth_1/CCIC_2026_test.vqm
+Info : Generated Verilog eLinx Mapping File using post-synthesis netlist
+Info : Generated Verilog eLinx Mapping File C:/Users/guoji/OneDrive/FPGA_Competetion/2026_CCIC/Project/elink_project_CICC/elink_project_CICC/CCIC_2026_test/CCIC_2026_test.runs/synth_1/CCIC_2026_test.vqm
+Info : Found Compiler Database Interface (ehiway_cdb) options that can modify the eLinx Settings File (.qsf) -- you must specify the --write_settings_files option to update the .qsf
+Info: eLinx 64-Bit Compiler Database Interface was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4612 megabytes
+    Info: Processing ended: Fri Apr 17 14:09:11 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+

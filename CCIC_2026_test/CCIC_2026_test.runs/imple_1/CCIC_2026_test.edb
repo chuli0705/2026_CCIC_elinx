@@ -1,0 +1,27 @@
+2026-04-17 14:10:08,281 [INFO] [ARC_Proc_5]:Deserialize device ends.
+2026-04-17 14:10:08,357 [INFO] [ARC_Proc_1]:Deserialize tiles ends.
+2026-04-17 14:10:08,473 [INFO] [ARC_Proc_3]:Deserialize cfgcells ends.
+2026-04-17 14:10:08,486 [INFO] [ARC_Proc_4]:Deserialize configmode ends.
+2026-04-17 14:10:08,576 [INFO] [UDM_Load_0]:Load eLinx design check point(.ecp) complete.
+2026-04-17 14:10:08,584 [INFO] [UDM_IP_1]:Begin parsing IP file(s)...
+2026-04-17 14:10:08,586 [INFO] [UDM_IP_1]:parse_ip_specific complete.
+2026-04-17 14:10:08,586 [INFO] [UDM_Mem_1]:VQM have NOT memory 
+2026-04-17 14:10:08,586 [INFO] [UDM_Mem_1]:parse_mem_initial complete.
+2026-04-17 14:10:08,588 [INFO] [BitGen_Proc_1]:Launched cram extraction...
+2026-04-17 14:10:09,316 [INFO] [BitGen_Proc_5]:Cram configuration total time consumed 0.719 second(s).
+2026-04-17 14:10:09,316 [INFO] [BitGen_Proc_6]:Launched bram extraction...
+2026-04-17 14:10:09,316 [INFO] [BitGen_Proc_7]:Bram extraction success.
+2026-04-17 14:10:09,316 [INFO] [BitGen_Proc_8]:Launched bram configuration...
+2026-04-17 14:10:09,319 [INFO] [BitGen_Proc_9]:Bram configuration success.
+2026-04-17 14:10:09,319 [INFO] [BitGen_Proc_10]:Bram processing total time consumed 0.015 second(s).
+2026-04-17 14:10:09,319 [DEBUG] [BitGen_Proc_9]:FST(Cram fast simulation) begin.
+2026-04-17 14:10:09,541 [INFO] [BitGen_Proc_9]:FST(Cram fast simulation) file output success.
+2026-04-17 14:10:09,543 [DEBUG] [BitGen_Proc_9]:MIN(Bram fast simulation) begin.
+2026-04-17 14:10:09,578 [INFO] [BitGen_Proc_9]:MIN(Bram fast simulation) file output success.
+2026-04-17 14:10:09,578 [INFO] [BitGen_Proc_20]:Head information:Device=EQ6HL130;Package=CSG484_H;Top=top;Version=eLinx3.0.7;Date=2026/04/17;Time=14:10:09
+2026-04-17 14:10:12,315 [INFO] [BitGen_Proc_10]:Raw PSK file output success.
+2026-04-17 14:10:12,653 [INFO] [BitGen_Proc_10]:Compressed PSK file output success.
+2026-04-17 14:10:12,653 [INFO] [BitGen_Proc_10]:Compressed PSK file output time consumed 0.109 second(s)
+2026-04-17 14:10:12,655 [INFO] [BitGen_Proc_10]:Bitstream file(s) output success.
+2026-04-17 14:10:12,655 [INFO] [BitGen_Proc_10]:Bitstream file(s) output time consumed 3.078 second(s).
+Bitgen all was well

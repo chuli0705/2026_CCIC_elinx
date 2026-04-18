@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="CCIC_2026_test">
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:last_row_data_out_mux" CBX_FILE_NAME="mux_rhc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_empty_compare" CBX_FILE_NAME="cmpr_04g.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_full_compare" CBX_FILE_NAME="cmpr_04g.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_counter:rd_ptr" CBX_FILE_NAME="cntr_qve.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:row_data_out_mux[0]" CBX_FILE_NAME="mux_rhc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo" CBX_FILE_NAME="dcfifo_4jl1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_empty_compare" CBX_FILE_NAME="cmpr_04g.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|a_fefifo:fifo_state|lpm_compare:is_almost_full_compare" CBX_FILE_NAME="cmpr_04g.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_counter:rd_ptr" CBX_FILE_NAME="cntr_qve.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:row_data_out_mux[0]" CBX_FILE_NAME="mux_rhc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo" CBX_FILE_NAME="dcfifo_lml1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:col_data_out_mux" CBX_FILE_NAME="mux_rhc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_hdmi:fifo_hdmi|dcfifo:dcfifo|dcfifo_4jl1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:col_data_out_mux" CBX_FILE_NAME="mux_rhc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top|sdram_top:sdram_top|sdram_fifo_ctrl:sdram_fifo_ctrl|fifo_ov5640:fifo_ov5640|dcfifo:dcfifo|dcfifo_lml1:auto_generated|scfifo:output_channel|a_fffifo:subfifo|lpm_mux:last_row_data_out_mux" CBX_FILE_NAME="mux_rhc.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
